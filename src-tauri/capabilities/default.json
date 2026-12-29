@@ -1,0 +1,10 @@
+{
+  "identifier": "lyraplot",
+  "description": "LyraPlot default window capabilities",
+  "windows": [
+    "*"
+  ],
+  "permissions": [
+    "core:default"
+  ]
+}

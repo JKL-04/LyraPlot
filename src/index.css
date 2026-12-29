@@ -1,0 +1,147 @@
+/* LyraPlot 全局样式与主题变量（从原程序恢复） */
+:root {
+  --bg-canvas: 247 248 250;
+  --bg-panel: 255 255 255;
+  --border: 229 231 235;
+  --border-strong: 209 213 219;
+  --text: 17 24 39;
+  --text-muted: 107 114 128;
+  --text-faint: 156 163 175;
+  --accent: 37 99 235;
+  --accent-soft: 219 234 254;
+  --danger: 220 38 38;
+}
+
+@tailwind base;
+@tailwind components;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family:
+    Microsoft YaHei UI,
+    Segoe UI,
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 13px;
+  color: rgb(var(--text));
+  background: rgb(var(--bg-canvas));
+  -webkit-font-smoothing: antialiased;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  overflow: hidden;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6d9de;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b9bec7;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+.icon-btn {
+  display: inline-flex;
+  height: 2rem;
+  width: 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: rgb(var(--text) / 0.8);
+  transition-property:
+    color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 0.15s;
+}
+.icon-btn:hover {
+  background-color: #0000000d;
+  --tw-text-opacity: 1;
+  color: rgb(var(--text) / var(--tw-text-opacity, 1));
+}
+.icon-btn:active {
+  background-color: #0000001a;
+}
+.icon-btn:disabled {
+  pointer-events: none;
+  opacity: 0.35;
+}
+.icon-btn[data-active="true"] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(var(--accent-soft) / var(--tw-bg-opacity, 1));
+  --tw-text-opacity: 1;
+  color: rgb(var(--accent) / var(--tw-text-opacity, 1));
+}
+.tb-sep {
+  margin-left: 0.375rem;
+  margin-right: 0.375rem;
+  height: 1.25rem;
+  width: 1px;
+  --tw-bg-opacity: 1;
+  background-color: rgb(var(--border) / var(--tw-bg-opacity, 1));
+}
+.field {
+  height: 1.75rem;
+  border-radius: 8px;
+  border: 1px solid rgb(var(--border));
+  background: #ffffff;
+  padding: 0 0.5rem;
+  color: rgb(var(--text));
+  outline: none;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+.field::placeholder {
+  color: rgb(var(--text-faint));
+}
+.field:focus {
+  border-color: rgb(var(--accent));
+  box-shadow: 0 0 0 3px rgb(var(--accent) / 0.15);
+}
+.field:disabled {
+  background: rgb(var(--border) / 0.22);
+  color: rgb(var(--text-faint));
+  cursor: not-allowed;
+}
+.field-cell {
+  height: 1.75rem;
+  width: 100%;
+  flex: none;
+  border-radius: 6px;
+  border-color: #e7ecf3;
+  background: #f7f9fc;
+  padding: 0 0.375rem;
+  font-size: 10.5px;
+  line-height: 1rem;
+  color: rgb(var(--text));
+}
+.field-cell:focus {
+  border-color: rgb(var(--accent));
+  box-shadow: 0 0 0 2px rgb(var(--accent) / 0.14);
+  background: #ffffff;
+}
+.field-cell:disabled {
+  background: rgb(var(--border) / 0.22);
+  border-color: rgb(var(--border) / 0.6);
+  color: rgb(var(--text-faint));
+  cursor: not-allowed;
+}
+.point-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@tailwind utilities;

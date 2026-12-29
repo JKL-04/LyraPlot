@@ -1,0 +1,12 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# 本地设计稿与本地打包输出（不提交）
+design/
+releases/
+
+*.local
+.DS_Store
+Thumbs.db
